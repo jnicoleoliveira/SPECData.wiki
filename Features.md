@@ -1,0 +1,1 @@
+Detailed descriptions about the available features in SPECdata.
