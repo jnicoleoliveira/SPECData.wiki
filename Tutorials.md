@@ -1,0 +1,1 @@
+Tutorials made to exemplify how to navigate the GUI and take advantage of the application's features.
