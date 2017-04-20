@@ -5,9 +5,9 @@
 <p align="center">
 <a href="https://github.com/jnicoleoliveira/SPECData/wiki"> Home </a>
 &emsp;
-<a href="https://github.com/jnicoleoliveira/SPECData/wiki/Getting-Started"> Getting Started </a>
-&emsp;
 <a href="https://github.com/jnicoleoliveira/SPECData/wiki/Features"> Features </a>
+&emsp;
+<a href="https://github.com/jnicoleoliveira/SPECData/wiki/Getting-Started"> Getting Started </a>
 &emsp;
 <a href="https://github.com/jnicoleoliveira/SPECData/wiki/Getting-Started"> How it Works </a>
 &emsp;
