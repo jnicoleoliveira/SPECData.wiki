@@ -1,6 +1,6 @@
 # Contents
-1. [Requirements](#Requirements)
-2. Installation
+1. [Requirements](#requirements)
+2. [Installation](#installation)
 3. Creating and Managing Your Database
 4. Creating and Analyzing an Experiment
 
