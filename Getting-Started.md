@@ -1,8 +1,8 @@
 # Contents
 1. [Requirements](#requirements)
 2. [Installation](#installation)
-3. Creating and Managing Your Database
-4. Creating and Analyzing an Experiment
+3. [Creating and Managing Your Database](#creating-and-managing-your-database)
+4. [Creating and Analyzing an Experiment](#creating-and-analyzing-an-experiment)
 
 ## Requirements
 
@@ -11,7 +11,8 @@
 ### Linux
 ### OSX
 
-## Creating Your Database
+## Creating and Managing Your Database
+### Creating Your Database
 ### Adding New Catalogue Files
 ### Search for Entries
 ### Update Entries
