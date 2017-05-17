@@ -15,8 +15,6 @@
     * [Export Analysis Summary](#export-analysis-summary)
     * [Export Cleaned Lines](#export-cleaned-lines)
 
-
-3. [Exporting Data](#exporting-data)
 ## Creating and Managing Your Database
 ### Creating Your Database
 ### Adding New Catalogue Files
