@@ -18,7 +18,8 @@ The setup script is located in the 'init' directory. Run the appropriate script 
         * Run the bash script, "linux-setup.sh" `bash linux-setup.sh`
     * Windows:
         * Go to init directory `cd init`
-        * Run the powershell script `./windows-setup.sh`
+        * Run the powershell script `./windows-setup.cmd`
+        * OR, you may just double click on the windows-setup.cmd file to run
     * OSX:
         * Go init directory `cd init`
         * Run the bash script, "linux-setup.sh" `bash osx-setup.sh`
