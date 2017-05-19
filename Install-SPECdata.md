@@ -1,5 +1,7 @@
 SPECdata can be run on Linux, Windows, or OSX operating systems. It is best to install SPECdata using
-the quick setup method, using the Anaconda environment manager. 
+the quick setup method, using the Anaconda environment manager. <br><br>
+NOTE:<br>If you run into any issues, please check the [FAQ](https://github.com/jnicoleoliveira/SPECData/wiki/FAQ),  or report your problem on the [Issues](https://github.com/jnicoleoliveira/SPECData/issues) page!
+
 
 ## Quick Setup
 1. **Install Anaconda**<br>
@@ -29,5 +31,4 @@ After the setup script has completed, the Setup Wizard will automatically run to
     * Create a new database or Import a pre-existing database
     * Choose the path for the executable file
 5. **Running SPECdata** <br>
-You are now done with your installation of SPECdata! 
-If you run into any issues, please check the [FAQ](https://github.com/jnicoleoliveira/SPECData/wiki/FAQ), [Tutorials](https://github.com/jnicoleoliveira/SPECData/wiki/Tutorials), or report your problem on the [Issues](https://github.com/jnicoleoliveira/SPECData/issues) page.
+You are now done with your installation of SPECdata! For help in using SPECdata, check out the [Getting Started](https://github.com/jnicoleoliveira/SPECData/wiki/Getting-Started), or [Tutorials](https://github.com/jnicoleoliveira/SPECData/wiki/Tutorials) page!
