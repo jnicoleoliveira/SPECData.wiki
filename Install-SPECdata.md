@@ -30,4 +30,4 @@ After the setup script has completed, the Setup Wizard will automatically run to
     * Choose the path for the executable file
 5. **Running SPECdata** <br>
 You are now done with your installation of SPECdata! 
-If you run into any issues, please check the FAQ, Tutorials, or report your problem on the Issues page.
+If you run into any issues, please check the [FAQ](https://github.com/jnicoleoliveira/SPECData/wiki/FAQ), [Tutorials](https://github.com/jnicoleoliveira/SPECData/wiki/Tutorials), or report your problem on the [Issues](https://github.com/jnicoleoliveira/SPECData/issues) page.
