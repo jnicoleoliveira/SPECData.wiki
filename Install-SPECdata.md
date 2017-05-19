@@ -15,7 +15,7 @@ Download Anaconda: https://docs.continuum.io/anaconda/install
 3. **Run Setup Script**
 The setup script is located in the 'init' directory. Run the appropriate script based on your operating system. <br>
     * Linux:
-        * Go init directory <br>
+        * Go to init directory <br>
     `cd init`
         * Run the bash script, "linux-setup.sh" `bash linux-setup.sh`
     * Windows:
