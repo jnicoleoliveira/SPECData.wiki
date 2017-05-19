@@ -1,2 +1,2 @@
 # Frequently Asked Questions!
-Listed here are the most commonly asked questions about SPECdata. If your question does not appear here, feel free to ask on the [Issues](https://github.com/jnicoleoliveira/SPECData/issues) page. 
+Listed here are the most commonly asked questions about SPECdata. If your question does not appear here, feel free to ask one on the [Issues](https://github.com/jnicoleoliveira/SPECData/issues) page. 
