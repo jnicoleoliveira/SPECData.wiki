@@ -2,7 +2,7 @@
 1. [Database Management](#database-management)
     * [Adding New Catalogue Files](#adding-new-catalogue-files)
     * [Search for Entries](#search-for-entries)
-    * [Update Entries](#update-entries)
+    * [Edit or Update Entries](#edit-or-update-entries)
     * [Delete Entries](#delete-entries)
 2. [Creating and Analyzing an Experiment](#creating-and-analyzing-an-experiment)
     * [Creating a New Experiment](#creating-a-new-experiment)
@@ -31,12 +31,29 @@ To **add** new catalog entries (known or artifact), use the **Import Files to Da
 ## Search for Entries
 1. At the Main Menu, select **Manage Database** <br><br>
 ![](https://github.com/jnicoleoliveira/SPECData/blob/master/resources/tutorial/manage_database/select_manage_database.png)
-2. To view the entries in your database, look to the **Molecule Entries** in the center of the page. 
-
-3. Filter your entries, by using the **Filter** options on the left. Filter by category, frequency, temperature or experiment type. Select **Filter Results**, and the corresponding entries will display on the **Molecule Entries Table.**
+2. To view the entries in your database, look at the items listed in the **Molecule Entries** table in the center of the page. <br><br>
+![](https://github.com/jnicoleoliveira/SPECData/blob/master/resources/tutorial/manage_database/molecule_entries_highlighted.png)
+3. Select an entry to see its corresponding **Info**, and **Peaks**. <br><br>
+![](https://github.com/jnicoleoliveira/SPECData/blob/master/resources/tutorial/manage_database/select_a_molecule.png)
+4. Filter your entries, by using the **Filter** options on the left. Filter by category, frequency, temperature or experiment type. Select **Filter Results**, and the corresponding entries will display on the **Molecule Entries** table. <br><br>
 ![](https://github.com/jnicoleoliveira/SPECData/blob/master/resources/tutorial/manage_database/filter_highlight.png)
 
-## Update Entries
+## Edit or Update Entries
+1. At the Main Menu, select **Manage Database** <br><br>
+![](https://github.com/jnicoleoliveira/SPECData/blob/master/resources/tutorial/manage_database/select_manage_database.png)
+3. Select an entry that you would like to update. <br><br>
+![](https://github.com/jnicoleoliveira/SPECData/blob/master/resources/tutorial/manage_database/select_a_molecule.png) 
+4. Select the **Edit** icon on the top right side.
+![](https://github.com/jnicoleoliveira/SPECData/blob/master/resources/tutorial/manage_database/edit_btn.png)
+5. A **Edit Entry** window will appear. 
+6. Edit the fields in the table
+![](https://github.com/jnicoleoliveira/SPECData/blob/master/resources/tutorial/manage_database/edit_entry_highlight_1.png)
+7. Update the composition, using the **Composition Selector** or upload new data, by uploading a full or peak spectrum. (See Uploading data for details)
+![](https://github.com/jnicoleoliveira/SPECData/blob/master/resources/tutorial/manage_database/edit_entry_highlight_2.png)
+9. Select **Save Changes** to save changes, or **Exit** to exit the without saving any changes made.
+![](https://github.com/jnicoleoliveira/SPECData/blob/master/resources/tutorial/manage_database/edit_entry_highlight_3.png)
+
+
 ## Delete Entries
 # Creating and Analyzing an Experiment
 ## Creating a New Experiment
