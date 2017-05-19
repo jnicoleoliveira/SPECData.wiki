@@ -1,5 +1,5 @@
 SPECdata can be run on Linux, Windows, or OSX operating systems. It is best to install SPECdata using
-the quick setup method, using the Anaconda environment manager. <br><br>
+the quick setup method, that uses the Anaconda environment manager. <br><br>
 If you run into any issues, please check the [FAQ](https://github.com/jnicoleoliveira/SPECData/wiki/FAQ),  or report your problem on the [Issues](https://github.com/jnicoleoliveira/SPECData/issues) page!
 
 
