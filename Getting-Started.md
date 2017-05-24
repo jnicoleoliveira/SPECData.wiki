@@ -28,7 +28,17 @@ Each entry type has associated **info**, that describes the entry, such as tempe
 To **add** new catalog entries (known or artifact), use the **Import Files to Database** option in the main menu. To **add** new experiments, select the **New Experiment** option in the main menu. To manage the database, (edit, delete, or query) use the **Manage Database** option in the main menu. 
 
 ## Adding New Catalogue Files
- 
+1. At the Main Menu, select **Import Files to Database** <br><br>
+![](https://github.com/jnicoleoliveira/SPECData/blob/master/resources/tutorial/import_files/select_import_files.png)
+
+2. Select files to be uploaded. <br><br>
+![](https://github.com/jnicoleoliveira/SPECData/blob/master/resources/tutorial/import_files/file_selector.png)
+
+3. **Add**, or **remove** selections. Select **Accept** to continue. <br><br>
+![](https://github.com/jnicoleoliveira/SPECData/blob/master/resources/tutorial/import_files/selector.png))
+
+4. Iterate through selections, adding data to each new entry. Select **OK** to continue, and **Cancel** to exit. <br> NOTE: _Entry names cannot have duplicates._ <br><br>
+![](https://github.com/jnicoleoliveira/SPECData/blob/master/resources/tutorial/import_files/add_entry.png)
 ## Search for Entries
 1. At the Main Menu, select **Manage Database** <br><br>
 ![](https://github.com/jnicoleoliveira/SPECData/blob/master/resources/tutorial/manage_database/select_manage_database.png)
@@ -44,14 +54,14 @@ To **add** new catalog entries (known or artifact), use the **Import Files to Da
 ![](https://github.com/jnicoleoliveira/SPECData/blob/master/resources/tutorial/manage_database/select_manage_database.png)
 3. Select an entry that you would like to update. <br><br>
 ![](https://github.com/jnicoleoliveira/SPECData/blob/master/resources/tutorial/manage_database/select_a_molecule.png) 
-4. Select the **Edit** icon on the top right side.
+4. Select the **Edit** icon on the top right side. <br><br>
 ![](https://github.com/jnicoleoliveira/SPECData/blob/master/resources/tutorial/manage_database/edit_btn.png)
 5. A **Edit Entry** window will appear. 
-6. Edit the fields in the table
+6. Edit the fields in the table <br><br>
 ![](https://github.com/jnicoleoliveira/SPECData/blob/master/resources/tutorial/manage_database/edit_entry_highlight_1.png)
-7. Update the composition, using the **Composition Selector** or upload new data, by uploading a full or peak spectrum. (See Uploading data for details)
+7. Update the composition, using the **Composition Selector** or upload new data, by uploading a full or peak spectrum. (See Uploading data for details) <br><br>
 ![](https://github.com/jnicoleoliveira/SPECData/blob/master/resources/tutorial/manage_database/edit_entry_highlight_2.png)
-9. Select **Save Changes** to save changes, or **Exit** to exit the without saving any changes made.
+9. Select **Save Changes** to save changes, or **Exit** to exit the without saving any changes made. <br><br>
 ![](https://github.com/jnicoleoliveira/SPECData/blob/master/resources/tutorial/manage_database/edit_entry_highlight_3.png)
 
 ## Delete Entries
