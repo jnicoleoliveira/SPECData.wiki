@@ -1,4 +1,4 @@
-**[Home](https://github.com/jnicoleoliveira/SPECData/wiki)**
+### **[Home](https://github.com/jnicoleoliveira/SPECData/wiki)**
 <br>
 **[Installation](https://github.com/jnicoleoliveira/SPECData/wiki/Install-SPECdata)**
 <br>
