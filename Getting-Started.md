@@ -14,8 +14,9 @@
     * [Export Analysis Summary](#export-analysis-summary)
     * [Export Cleaned Lines](#export-cleaned-lines)
 
-# Database Management
 
+
+# Database Management
 The SPECdata database consists of 3 types of entries - **known**, **artifact**, and **experiment**. 
 <br>
 * **Known**:      Represent molecules to be identified in an experiment spectrum
@@ -53,13 +54,25 @@ To **add** new catalog entries (known or artifact), use the **Import Files to Da
 9. Select **Save Changes** to save changes, or **Exit** to exit the without saving any changes made.
 ![](https://github.com/jnicoleoliveira/SPECData/blob/master/resources/tutorial/manage_database/edit_entry_highlight_3.png)
 
-
 ## Delete Entries
+1. At the Main Menu, select **Manage Database** <br><br>
+![](https://github.com/jnicoleoliveira/SPECData/blob/master/resources/tutorial/manage_database/select_manage_database.png)
+3. Select an entry that you would like to delete. While holding the _Ctrl_ button, you may select multiple  entries to delete. <br><br>
+![](https://github.com/jnicoleoliveira/SPECData/blob/master/resources/tutorial/manage_database/select_a_molecule.png) 
+4. Select the **delete button** (trash icon) on the top right side. <br> <br>
+![](https://github.com/jnicoleoliveira/SPECData/blob/master/resources/tutorial/manage_database/delete_btn.png)
+
+
+
+
 # Creating and Analyzing an Experiment
 ## Creating a New Experiment
 ## Save Experiment Analysis
 ## Load an Experiment
 ## Analyzing your Experiment
+
+
+
 
 # Exporting Data
 ## Export Assignment Data
