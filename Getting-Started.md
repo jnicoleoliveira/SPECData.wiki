@@ -1,4 +1,4 @@
-Welcome to the Get Started page - with descriptions on how to use SPECdata! Learn how to manage your database, analyze an experiment, export your results, and more! Check out the [Tutorials](https://github.com/jnicoleoliveira/SPECData/wiki/Tutorials) page for step-by-step instructions on how to use SPECdata! For any additional questions, be sure to report them on the [Issues](https://github.com/jnicoleoliveira/SPECData/issues) page.
+Welcome to the Getting Started page - an overview on how to use SPECdata. Learn how to manage your database, analyze an experiment, export your results, and more! Check out the [Tutorials](https://github.com/jnicoleoliveira/SPECData/wiki/Tutorials) page for step-by-step instructions on how to use SPECdata or ask a question on the [Issues](https://github.com/jnicoleoliveira/SPECData/issues) page.
 <br>
 # Contents
 1. [Database Management](#database-management)
