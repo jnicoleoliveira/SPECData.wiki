@@ -34,22 +34,25 @@ After the setup script has completed, the Setup Wizard will automatically run to
 You are now done with your installation of SPECdata! For help in using SPECdata, check out the [Getting Started](https://github.com/jnicoleoliveira/SPECData/wiki/Getting-Started), or [Tutorials](https://github.com/jnicoleoliveira/SPECData/wiki/Tutorials) page!
 <br><br>
 ## Alternative Setup (Not Recommended)
-Before installing with this method, be sure to use Python2.7.
-1.  **Download latest version of SPECdata** <br>
+_This setup method is not recommended due to potential requirements installation issues. The quick setup method lessens a number of steps required to build the environment, create executable files, and initialize the database. This method requires the user to do this manually._ <br>
+
+1. **Get Requirements**
+    * Before installing with this method, be sure to use Python2.7
+2.  **Download latest version of SPECdata** <br>
 
     * Clone or Download from the master branch: <br>https://github.com/jnicoleoliveira/SPECData.git
     * Unzip file 
-2. **Add SPECdata package to PYTHONPATH** <br>
+3. **Add SPECdata package to PYTHONPATH** <br>
     * Go to the top program directory 
     * Add package directory to python path <br>
       `export PYTHONPATH=$PYTHONPATH:`pwd``
-3. **Install Requirements**
+4. **Install Requirements**
     * `python setup.py build`
     * `python setup.py install`
-4. **Run Init Script**
+5. **Run Init Script**
     * `cd init`
     * `python init.py`
-5. **Running SPECdata**
+6. **Running SPECdata**
     * Return to the top directory ( `cd ..` )
     * Run application
       `python app.py`
