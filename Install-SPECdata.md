@@ -12,7 +12,7 @@ Download Anaconda: https://docs.continuum.io/anaconda/install
 
     * Clone or Download from the master branch: <br>https://github.com/jnicoleoliveira/SPECData.git
     * Unzip file 
-3. **Run Setup Script**
+3. **Run Setup Script** <br>
 The setup script is located in the 'init' directory. Run the appropriate script based on your operating system. <br>
     * Linux:
         * Go to init directory <br>
@@ -25,10 +25,31 @@ The setup script is located in the 'init' directory. Run the appropriate script 
     * OSX:
         * Go init directory `cd init`
         * Run the bash script, "linux-setup.sh" `bash osx-setup.sh`
-4. **Setup Wizard**
+4. **Setup Wizard**<br>
 After the setup script has completed, the Setup Wizard will automatically run to configure SPECdata. Following the instructions of the wizard you will:
     * Check if you have all necessary requirements
     * Create a new database or Import a pre-existing database
     * Choose the path for the executable file
 5. **Running SPECdata** <br>
 You are now done with your installation of SPECdata! For help in using SPECdata, check out the [Getting Started](https://github.com/jnicoleoliveira/SPECData/wiki/Getting-Started), or [Tutorials](https://github.com/jnicoleoliveira/SPECData/wiki/Tutorials) page!
+<br><br>
+## Alternative Setup (Not Recommended)
+Before installing with this method, be sure to use Python2.7.
+1.  **Download latest version of SPECdata** <br>
+
+    * Clone or Download from the master branch: <br>https://github.com/jnicoleoliveira/SPECData.git
+    * Unzip file 
+2. **Add SPECdata package to PYTHONPATH** <br>
+    * Go to the top program directory 
+    * Add package directory to python path <br>
+      `export PYTHONPATH=$PYTHONPATH:`pwd``
+3. **Install Requirements**
+    * `python setup.py build`
+    * `python setup.py install`
+4. **Run Init Script**
+    * `cd init`
+    * `python init.py`
+5. **Running SPECdata**
+    * Return to the top directory ( `cd ..` )
+    * Run application
+      `python app.py`
