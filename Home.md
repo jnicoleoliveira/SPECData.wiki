@@ -1,5 +1,5 @@
 <p align="center">
-<img src ="https://github.com/jnicoleoliveira/SPECData/blob/master/resources/specdata_logo_dark.png" width="500">
+<img src ="https://github.com/jnicoleoliveira/SPECData/blob/master/resources/new_logo_caption.png" width="500">
 
 </p>
 <p align="center">
